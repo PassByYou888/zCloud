@@ -51,12 +51,21 @@
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[ZNet](https://github.com/PassByYou888/ZNet)、[ZServer4D](https://github.com/PassByYou888/ZServer4D)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
 
 - 服务器体系：C4 服务器（S05）、网络底层与 IO 引擎（S03）
 - 基础库体系（S01）
+
+---
 
 ## 代码量统计
 
@@ -79,3 +88,9 @@
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥59.62（$8.40）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥128（$18.07）
 - GPT（GPT-6.2 Sol）：约 ¥128（$18.07）
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
